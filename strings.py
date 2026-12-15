@@ -16,7 +16,7 @@ text3=text2.upper()
 
 print("text3")
 
-clean text3 to "Techcamp Kenya"
+#clean text3 to "Techcamp Kenya"
 
 
 text3="              techCAMP  KENya      "

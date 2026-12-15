@@ -21,6 +21,5 @@ print(temp)
 #temp=56.8926 to 8.926
 temp=56.8926
 temp=str(temp)
-temp=
 
 print(temp)
